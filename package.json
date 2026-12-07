@@ -60,7 +60,7 @@
       "@tiptap/pm": "3.34.0",
       "@tiptap/y-tiptap": "3.3.0",
       "fflate": "0.8.3",
-      "minimatch": "11.0.9",
+      "minimatch": "11.0.10",
       "zod": "4.6.7"
     },
     "auditConfig": {
