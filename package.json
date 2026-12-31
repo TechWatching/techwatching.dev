@@ -50,7 +50,7 @@
     "@stefanobartoletti/nuxt-social-share": "^3.3.3",
     "eslint": "^10.17.0",
     "serve": "^14.2.8",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "vue-tsc": "^3.4.5"
   },
   "pnpm": {
