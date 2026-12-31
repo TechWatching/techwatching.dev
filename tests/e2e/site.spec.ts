@@ -25,6 +25,17 @@ test('navigates through the home and blog pages without client errors', async ({
   expect(pageErrors).toEqual([])
 })
 
+test('keeps the main navigation usable on mobile', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto('/')
+
+  await page.getByRole('button', { name: /menu/i }).click()
+  await page.getByRole('link', { name: 'Speaking', exact: true }).click()
+
+  await expect(page).toHaveURL(/\/speaking$/)
+  await expect(page.getByRole('heading', { name: 'Speaking', exact: true })).toBeVisible()
+})
+
 test('serves RSS and Atom feeds', async ({ request }) => {
   const rss = await request.get('/feed.rss')
   const atom = await request.get('/feed.atom')
