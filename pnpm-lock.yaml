@@ -18,8 +18,8 @@ importers:
   .:
     dependencies:
       '@fontsource-variable/public-sans':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^6.0.2
+        version: 6.0.2
       '@giscus/vue':
         specifier: ^3.1.1
         version: 3.1.1(vue@3.5.45(typescript@6.0.3))
@@ -581,8 +581,8 @@ packages:
     peerDependencies:
       vue: '>=3.3.0'
 
-  '@fontsource-variable/public-sans@5.3.0':
-    resolution: {integrity: sha512-AVfkmAt50BMXWpOO21FAntiJFKGX6xTc2dSL8dxtDteONe9IuRXJWGbs0EbG955vAMCq23ENeuopuW87cGWDSQ==}
+  '@fontsource-variable/public-sans@6.0.2':
+    resolution: {integrity: sha512-I45nOHo7g0sszGBNarUibSwd6KbK2qBd2yUYXnSr84qzuHoDi27N/Ry6KQpFw8zcEjJ6TtYmGZW/LqJ6Rmn/eg==}
 
   '@giscus/vue@3.1.1':
     resolution: {integrity: sha512-xgsc93MibRQ0d1glBxN1BrEREHTIf3BPYs/3R+UZHNqawFFoWBV6iJ7uVCXMqoEKZdE2c78B3aKt5gfGqo8I5A==}
@@ -7646,7 +7646,7 @@ snapshots:
       '@floating-ui/utils': 0.2.12
       vue: 3.5.45(typescript@6.0.3)
 
-  '@fontsource-variable/public-sans@5.3.0': {}
+  '@fontsource-variable/public-sans@6.0.2': {}
 
   '@giscus/vue@3.1.1(vue@3.5.45(typescript@6.0.3))':
     dependencies:

@@ -14,7 +14,7 @@
     "typecheck": "nuxt typecheck"
   },
   "dependencies": {
-    "@fontsource-variable/public-sans": "^5.3.0",
+    "@fontsource-variable/public-sans": "^6.0.2",
     "@giscus/vue": "^3.1.1",
     "@iconify-json/lucide": "^1.2.156",
     "@iconify-json/simple-icons": "^1.2.103",
