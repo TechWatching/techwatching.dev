@@ -29,7 +29,10 @@ test('lists the videos with working watch links and thumbnails', async ({ page }
   ]
 
   for (const video of videos) {
-    await expect(page.getByRole('link', { name: video.title, exact: true })).toHaveAttribute('href', `https://youtu.be/${video.id}`)
+    const link = page.getByRole('link', { name: video.title, exact: true })
+    await expect(link).toHaveAttribute('href', `https://youtu.be/${video.id}`)
+    await expect(link).toHaveAttribute('lang', 'fr')
+    await expect(page.getByRole('heading', { name: video.title, exact: true })).toHaveAttribute('lang', 'fr')
   }
 
   const thumbnail = page.locator('img[src*="ejZROuNY7WQ"]').first()

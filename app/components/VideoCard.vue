@@ -28,6 +28,7 @@ function isExternal(to: string) {
     :title="video.title"
     :to="getVideoUrl(video)"
     target="_blank"
+    lang="fr"
     class="group"
     :ui="{
       root: 'overflow-hidden',
@@ -75,7 +76,10 @@ function isExternal(to: string) {
         />
         <time :datetime="video.date">{{ formatDate(video.date) }}</time>
       </p>
-      <h3 class="mt-1 text-base font-semibold text-pretty text-highlighted">
+      <h3
+        lang="fr"
+        class="mt-1 text-base font-semibold text-pretty text-highlighted"
+      >
         {{ video.title }}
       </h3>
       <p class="mt-2 text-[15px] text-pretty text-muted">
