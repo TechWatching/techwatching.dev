@@ -1,0 +1,173 @@
+title: Videos
+description: Technical videos, in French, about GitHub Copilot, VS Code, Azure and developer tooling.
+navigation.icon: i-lucide-video
+seo:
+  title: Videos - Alexandre Nédélec
+  description: Watch Alexandre Nédélec's technical videos in French about GitHub Copilot, VS Code, Azure Functions, Pulumi and developer tooling on the TechWatching YouTube channel.
+channel:
+  name: TechWatching
+  url: https://www.youtube.com/@techwatching
+  videosUrl: https://www.youtube.com/@techwatching/videos
+videos:
+  - id: en0kakucVec
+    title: "De la documentation interactive avec les SQL Notebooks #vscode #mssql"
+    description: "A YouTube Short about SQL Notebooks in VS Code: documentation for your database that you can run live."
+    date: "2026-06-19"
+    duration: "1:09"
+    format: short
+    topics:
+      - VS Code
+      - SQL
+  - id: yqQFQQ-diLI
+    title: "Planifier son agenda pour Microsoft Build à l'aide de l'IA"
+    description: "How to use an Agent Skill from the GitHub Copilot App to build your own agenda for Microsoft Build."
+    date: "2026-05-26"
+    duration: "2:05"
+    topics:
+      - GitHub Copilot
+      - Agent Skills
+      - Microsoft Build
+    links:
+      - label: Build CLI
+        to: https://github.com/microsoft/Build-CLI
+      - label: Microsoft Build
+        to: https://build.microsoft.com/en-US/home
+  - id: VCmJcrUWsog
+    title: "Toutes les roadmaps dev sont ici... même la mienne"
+    description: "A look at Developer Roadmaps (roadmap.sh), the community project to find roadmaps and learn new dev concepts, plus a new roadmap I created about GitHub Copilot."
+    date: "2026-05-19"
+    duration: "2:19"
+    topics:
+      - Learning
+      - GitHub Copilot
+    links:
+      - label: roadmap.sh
+        to: https://roadmap.sh/
+      - label: My GitHub Copilot roadmap
+        to: https://roadmap.sh/r/github-copilot-jvxut
+  - id: ejZROuNY7WQ
+    title: "GitHub Copilot App : ce que personne ne vous a encore montré"
+    description: "A tour of the GitHub Copilot App, the desktop application for agentic development, which I tested in private preview for several weeks before its technical preview announcement. It covers sessions, workflows and customization."
+    date: "2026-05-15"
+    duration: "17:15"
+    topics:
+      - GitHub Copilot
+      - Agentic development
+    links:
+      - label: Documentation
+        to: https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app
+      - label: Technical preview announcement
+        to: https://github.blog/changelog/2026-05-14-github-copilot-app-is-now-available-in-technical-preview
+      - label: GitHub repository
+        to: https://github.com/github/app
+  - id: jKZkOzrWj90
+    title: "MCP, prompts, instructions : comment ton équipe peut mieux utiliser GitHub Copilot"
+    description: "Tips to get more out of GitHub Copilot as a team: instructions for your commit messages and a prompt to easily generate pull requests in Azure DevOps."
+    date: "2026-01-12"
+    duration: "8:19"
+    topics:
+      - GitHub Copilot
+      - VS Code
+      - Azure DevOps
+    links:
+      - label: My Copilot goodies
+        to: https://github.com/TechWatching/copilot-goodies/
+      - label: Awesome Copilot
+        to: https://github.com/github/awesome-copilot
+  - id: pLe1xYq9g9E
+    title: "Comment explorer un dépôt GitHub dans VS Code sans le cloner ?"
+    description: "How to explore a GitHub or Azure Repos repository in Visual Studio Code without cloning it locally, thanks to the Remote Repositories extension."
+    date: "2025-11-29"
+    duration: "3:11"
+    topics:
+      - VS Code
+      - GitHub
+    links:
+      - label: Extension repository
+        to: https://github.com/microsoft/vscode-remote-repositories-github
+      - label: Marketplace
+        to: https://marketplace.visualstudio.com/items?itemName=ms-vscode.remote-repositories
+  - id: OlkDNAYAeyU
+    title: "GitHub Copilot CLI corrige mon site grâce à Playwright MCP"
+    description: "How to use the Playwright MCP server from GitHub Copilot CLI to fix bugs in a web application."
+    date: "2025-10-07"
+    duration: "6:24"
+    topics:
+      - GitHub Copilot CLI
+      - MCP
+      - Playwright
+    links:
+      - label: Playwright MCP server
+        to: https://github.com/microsoft/playwright-mcp
+      - label: GitHub Copilot CLI
+        to: https://github.com/github/copilot-cli
+  - id: Ds_mhehgt80
+    title: "Créer un prompt réutilisable pour GitHub Copilot"
+    description: "How to create and use a reusable prompt for GitHub Copilot in VS Code."
+    date: "2025-09-15"
+    duration: "8:33"
+    topics:
+      - GitHub Copilot
+      - VS Code
+    links:
+      - label: Create your first prompt file
+        to: https://docs.github.com/en/copilot/tutorials/customization-library/prompt-files/your-first-prompt-file
+      - label: Awesome Copilot
+        to: https://github.com/github/awesome-copilot
+  - id: jvVm3FeDjuo
+    title: "Quelles nouveautés pour Visual Studio Code Août 2025 (1.104)?"
+    description: "A look at some new GitHub Copilot features in the August 2025 release of Visual Studio Code (1.104)."
+    date: "2025-09-12"
+    duration: "8:22"
+    topics:
+      - VS Code
+      - GitHub Copilot
+    links:
+      - label: VS Code 1.104 release notes
+        to: https://code.visualstudio.com/updates/v1_104
+      - label: Awesome Copilot
+        to: https://github.com/github/awesome-copilot
+  - id: eDWfUwrxsu4
+    title: "Comment interagir avec l’API REST de GitHub depuis le terminal [GitHub CLI] ?"
+    description: "How to call the GitHub REST API directly from your terminal with the GitHub CLI, using GitHub Copilot in the command line, jq and Nushell to explore the results."
+    date: "2025-09-09"
+    duration: "9:23"
+    topics:
+      - GitHub CLI
+      - Nushell
+    links:
+      - label: GitHub REST API documentation
+        to: https://docs.github.com/en/rest
+      - label: GitHub CLI
+        to: https://cli.github.com/
+      - label: Nushell
+        to: https://www.nushell.sh/
+  - id: XlZ7sBC09RY
+    title: "Tous les portails Microsoft en un outil"
+    description: "Discover cmd.ms, a tool that makes it easy to reach every Microsoft portal without getting lost, especially handy for Azure and Microsoft 365 users."
+    date: "2025-09-01"
+    duration: "5:24"
+    topics:
+      - Azure
+      - Microsoft 365
+    links:
+      - label: cmd.ms
+        to: https://cmd.ms/
+      - label: GitHub repository
+        to: https://github.com/merill/cmd
+  - id: MmQqsVAONf0
+    title: "Flex Consumption Plan : Provisionner & Déployer vos Azure Functions"
+    description: "What the Flex Consumption plan is for Azure Functions, how to provision a Function App on it with Infrastructure as Code using Pulumi and TypeScript, and how to deploy a .NET 8 isolated app to it."
+    date: "2024-09-08"
+    duration: "20:32"
+    topics:
+      - Azure Functions
+      - Pulumi
+      - Infrastructure as Code
+    links:
+      - label: Blog article
+        to: /posts/flex-consumption-plan
+      - label: GitHub repository
+        to: https://github.com/TechWatching/AzureFunctionsFlexConsumptionPlan
+      - label: Microsoft documentation
+        to: https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan

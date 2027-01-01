@@ -76,6 +76,7 @@ techwatching.dev/
 │   ├── 0.index.yml               # home page structured data
 │   ├── 1.posts/                  # blog posts — {number}.{slug}.md
 │   ├── 2.speaking.yml            # speaking events array
+│   ├── 4.videos.yml              # YouTube videos (channel + videos array)
 │   └── 3.goodies/                # goodies/tools — {slug}.md
 ├── server/
 │   ├── api/                      # JSON API endpoints (*.<method>.ts)
@@ -92,7 +93,7 @@ techwatching.dev/
 ### Key architecture notes
 
 - **Static generation**: all routes prerendered via `routeRules: { '/**': { prerender: true } }` and Nitro crawl
-- **Content collections**: defined in `content.config.ts` using `defineCollection` + zod schemas; collection names are `index`, `posts`, `speaking`, `goodies`, `goodiesPage`, `content`
+- **Content collections**: defined in `content.config.ts` using `defineCollection` + zod schemas; collection names are `index`, `posts`, `speaking`, `goodies`, `goodiesPage`, `videos`, `content`
 - **Server handlers**: must import from `@nuxt/content/server` and pass `event` as first arg: `queryCollection(event, 'posts')`
 - **Commit messages**: follow Conventional Commits (see `.github/git-commit-instructions.md`)
 

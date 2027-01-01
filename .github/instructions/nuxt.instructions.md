@@ -70,7 +70,7 @@ if (post.value.image?.src) {
 
 ## Content Fetching
 
-- Use `queryCollection('collectionName')` — collection names match keys in `content.config.ts` exports: `index`, `blog`, `posts`, `goodies`, `goodiesPage`, `speaking`, `content`
+- Use `queryCollection('collectionName')` — collection names match keys in `content.config.ts` exports: `index`, `blog`, `posts`, `goodies`, `goodiesPage`, `speaking`, `videos`, `content`
 - Filter by path: `.path(route.path).first()` for single items, `.all()` for lists
 - Order posts by date: `.order('date', 'DESC').all()`
 - Use `queryCollectionItemSurroundings('posts', route.path, { fields: ['description'] })` for prev/next post navigation
