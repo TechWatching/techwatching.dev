@@ -18,6 +18,11 @@ const items = computed(() => [
     active: route.path.startsWith('/speaking')
   },
   {
+    label: 'Videos',
+    to: '/videos',
+    active: route.path.startsWith('/videos')
+  },
+  {
     label: 'Goodies',
     to: '/goodies',
     active: route.path.startsWith('/goodies')

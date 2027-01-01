@@ -99,7 +99,8 @@ export default defineNuxtConfig({
         'simple-icons:github',
         'simple-icons:hashnode',
         'simple-icons:linkedin',
-        'simple-icons:mastodon'
+        'simple-icons:mastodon',
+        'simple-icons:youtube'
       ],
       scan: {
         globInclude: [

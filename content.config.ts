@@ -102,6 +102,34 @@ export const collections = {
       image: createImageSchema().optional()
     })
   }),
+  videos: defineCollection({
+    source: '4.videos.yml',
+    type: 'page',
+    schema: z.object({
+      channel: z.object({
+        name: z.string().nonempty(),
+        url: z.string().nonempty(),
+        videosUrl: z.string().nonempty()
+      }),
+      videos: z.array(
+        z.object({
+          id: z.string().regex(/^[\w-]{11}$/),
+          title: z.string().nonempty(),
+          description: z.string().nonempty(),
+          date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+          duration: z.string().regex(/^\d+:\d{2}$/),
+          format: z.enum(['video', 'short']).optional(),
+          topics: z.array(z.string().nonempty()).optional(),
+          links: z.array(
+            z.object({
+              label: z.string().nonempty(),
+              to: z.string().nonempty()
+            })
+          ).optional()
+        })
+      )
+    })
+  }),
   posts: defineCollection({
     source: '1.posts/**/*',
     type: 'page',

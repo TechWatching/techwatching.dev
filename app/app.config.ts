@@ -28,6 +28,11 @@ export default defineAppConfig({
       label: 'Bluesky'
     },
     {
+      icon: 'i-simple-icons-youtube',
+      to: 'https://www.youtube.com/@techwatching',
+      label: 'YouTube'
+    },
+    {
       icon: 'i-simple-icons-hashnode',
       to: 'https://techwatching.hashnode.dev/',
       label: 'Hashnode'

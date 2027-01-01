@@ -35,7 +35,7 @@ authors:
 - Blog posts: numeric prefix + kebab-case slug — `78.post-slug.md` where 78 is the next available number
 - Goodies: no numeric prefix required — `tool-name.md` in `content/3.goodies/`
 - Determine next post number by reading the highest existing number in `content/1.posts/` and incrementing by 1
-- YAML collection pages use numeric prefix + name: `0.index.yml`, `1.posts.yml`, `2.speaking.yml`, `3.goodies.yml`
+- YAML collection pages use numeric prefix + name: `0.index.yml`, `1.posts.yml`, `2.speaking.yml`, `3.goodies.yml`, `4.videos.yml`
 
 ## Markdown Formatting
 
@@ -71,6 +71,7 @@ posts: defineCollection({
 - `1.posts.yml` — blog listing page metadata (align, links, image)
 - `2.speaking.yml` — speaking events array with `type` and `format` enums
 - `3.goodies.yml` — goodies listing page metadata
+- `4.videos.yml` — `channel` links plus a `videos` array (`id` = 11-char YouTube ID, `title`, `description`, `date` as `YYYY-MM-DD`, `duration` as `m:ss`, optional `format: short`, `topics`, `links`); add the thumbnail as `public/images/videos/{id}.jpg`
 
 ## Speaking Events
 
