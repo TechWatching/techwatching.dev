@@ -10,9 +10,9 @@ overrides:
   '@tiptap/pm': 3.35.4
   '@tiptap/y-tiptap': 3.3.3
   fflate: 0.8.4
-  glob: 15.0.20
+  glob: 15.0.21
   minimatch: 11.0.33
-  tar: 8.2.3
+  tar: 8.2.4
   zod: 4.6.7
 
 importers:
@@ -4545,8 +4545,8 @@ packages:
     resolution: {integrity: sha512-XxwI8EOhVQgWp6iDL+3b0r86f4d6AX6zSU55HfB4ydCEuXLXc5FcYeOu+nnGftS4TEju/11rt4KJPTMgbfmv4A==}
     engines: {node: '>=10.13.0'}
 
-  glob@15.0.20:
-    resolution: {integrity: sha512-zbhDoU5polLwHCs+HMtGxj9JmcOtIu/hZu1nJ2l5HPpG/63m5/RN+hxbbrkQ482YYTgcOLiU0XL8tTuHACVrzQ==}
+  glob@15.0.21:
+    resolution: {integrity: sha512-UMX6Kc86y1UWPutrMn4XqfqDsCQMwvZN58FhO9SKYQ4F4Ygj/u6E66XkbGSc2Fgkk8ePiGGqcxHSUhA8GBJceQ==}
     engines: {node: 20 || >=22}
 
   global-directory@4.0.1:
@@ -6503,8 +6503,8 @@ packages:
   tar-stream@3.3.0:
     resolution: {integrity: sha512-rQZZfW2Q4YDCFJyP8KFDG+gfMzcOHaMYq0gb9jzH2gsK0P5qXVpu+UoKE1qaZcs3/R6QVkJr2228nlZoM1V5PA==}
 
-  tar@8.2.3:
-    resolution: {integrity: sha512-we+Kl9CewW7UKfWyucbG0RaTM19pAroyV7nb1+/nW39rv04rj3Re08IAdsSACxGDbQLWbwTDuToWT0nWVJHBeQ==}
+  tar@8.2.4:
+    resolution: {integrity: sha512-AuMVS/ogNu+hQOm99w0Xp5ploZmO7EbPxXEV7hwy3E5IWj5eRdoO8CaXRdHHhascsTVN7DcGrVTb/YWpOajjiw==}
     engines: {node: '>=22'}
 
   teex@1.0.1:
@@ -7945,7 +7945,7 @@ snapshots:
       node-fetch: 2.7.0
       nopt: 8.1.0
       semver: 7.8.6
-      tar: 8.2.3
+      tar: 8.2.4
     transitivePeerDependencies:
       - encoding
       - supports-color
@@ -10843,7 +10843,7 @@ snapshots:
       async-sema: 3.1.1
       bindings: 1.5.0
       estree-walker: 2.0.2
-      glob: 15.0.20
+      glob: 15.0.21
       graceful-fs: 4.2.12
       node-gyp-build: 4.8.4
       picomatch: 4.0.7
@@ -12212,7 +12212,7 @@ snapshots:
     dependencies:
       is-glob: 4.0.3
 
-  glob@15.0.20:
+  glob@15.0.21:
     dependencies:
       minimatch: 11.0.33
       path-scurry: 4.1.8
@@ -15304,7 +15304,7 @@ snapshots:
       - bare-buffer
       - react-native-b4a
 
-  tar@8.2.3: {}
+  tar@8.2.4: {}
 
   teex@1.0.1:
     dependencies:
