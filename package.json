@@ -60,9 +60,9 @@
       "@tiptap/pm": "3.35.4",
       "@tiptap/y-tiptap": "3.3.3",
       "fflate": "0.8.4",
-      "glob": "15.0.20",
+      "glob": "15.0.21",
       "minimatch": "11.0.33",
-      "tar": "8.2.3",
+      "tar": "8.2.4",
       "zod": "4.6.7"
     },
     "auditConfig": {
@@ -71,7 +71,7 @@
       ]
     }
   },
-  "packageManager": "pnpm@10.34.9",
+  "packageManager": "pnpm@10.34.11",
   "engines": {
     "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
   }
